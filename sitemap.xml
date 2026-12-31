@@ -1,57 +1,141 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://loancustomercare.github.io/Pocket-Nova-App/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://loancustomercare.github.io/Pocket-Nova-App/index.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://loancustomercare.github.io/Pocket-Nova-App/contact.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://loancustomercare.github.io/Pocket-Nova-App/eligibility.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://loancustomercare.github.io/Pocket-Nova-App/how-it-works.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://loancustomercare.github.io/Pocket-Nova-App/faqs.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://loancustomercare.github.io/Pocket-Nova-App/grievance.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://loancustomercare.github.io/Pocket-Nova-App/privacy.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://loancustomercare.github.io/Pocket-Nova-App/terms.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-</urlset>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sitemap | Pocket Nova Loan App</title>
+  <meta name="description" content="Complete HTML sitemap for Pocket Nova Loan App official pages including Customer Support - 7667142217, eligibility, FAQs, grievance, and legal guides.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://loancustomercare.github.io/Pocket-Nova-App/sitemap.html">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://loancustomercare.github.io/Pocket-Nova-App/sitemap.html">
+  <meta property="og:title" content="Sitemap | Pocket Nova Loan App">
+  <meta property="og:description" content="Browse all pages on the Pocket Nova Loan App portal. Customer Support - 7667142217.">
+  <meta property="og:image" content="https://loancustomercare.github.io/Pocket-Nova-App/assets/pocketnova-app-banner.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sitemap | Pocket Nova Loan App">
+  <meta name="twitter:description" content="HTML Sitemap for Pocket Nova Loan App. Customer Support - 7667142217.">
+  <meta name="twitter:image" content="https://loancustomercare.github.io/Pocket-Nova-App/assets/pocketnova-app-banner.jpg">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured Data: WebPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "HTML Sitemap - Pocket Nova Loan App",
+    "url": "https://loancustomercare.github.io/Pocket-Nova-App/sitemap.html",
+    "description": "Complete HTML sitemap for Pocket Nova Loan App. Customer Support - 7667142217."
+  }
+  </script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>✦ PocketNova — Verified Official Digital Loan Experience</span>
+    <span>Simple • Clear • Convenient</span>
+  </div>
+</div>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="index.html" aria-label="PocketNova home">
+      <img src="assets/pocketnova-logo.jpg" alt="Pocket Nova Loan App official logo">
+    </a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="how-it-works.html">How It Works</a>
+      <a href="eligibility.html">Eligibility</a>
+      <a href="faqs.html">FAQs</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="btn nav-cta" href="contact.html">Get Support</a>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Site Directory</span>
+      <h1>HTML Sitemap — Pocket Nova Loan App</h1>
+      <p>Quickly navigate all official pages, loan guides, and support resources on PocketNova. <strong>Customer Support - 7667142217</strong>.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid">
+        <div class="card">
+          <h3>Main Pages</h3>
+          <ul class="muted" style="padding-left:18px; line-height:2;">
+            <li><a href="index.html">Home — Pocket Nova Loan App</a></li>
+            <li><a href="how-it-works.html">How Pocket Nova Works — Application Process</a></li>
+            <li><a href="eligibility.html">Eligibility Criteria & Required Documents</a></li>
+            <li><a href="faqs.html">FAQs — Common Questions & Answers</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Support & Resolution</h3>
+          <ul class="muted" style="padding-left:18px; line-height:2;">
+            <li><a href="contact.html">Contact Support (7667142217 Call & WhatsApp)</a></li>
+            <li><a href="grievance.html">Grievance Support & Complaint Process</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Legal & Policies</h3>
+          <ul class="muted" style="padding-left:18px; line-height:2;">
+            <li><a href="privacy.html">Privacy Policy & Data Protection</a></li>
+            <li><a href="terms.html">Terms & Conditions — User Agreement</a></li>
+            <li><a href="sitemap.xml">XML Sitemap (For Search Engines)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="notice" style="margin-top:24px;">
+        <strong>Customer Support:</strong> For general website or application information enquiries, reach our desk at <strong>7667142217</strong> (Call & WhatsApp) or visit the <a href="contact.html">Contact Support</a> page.
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img class="footer-logo" src="assets/pocketnova-logo.jpg" alt="PocketNova official logo">
+        <p>A verified official digital loan experience presented by PocketNova. Review the applicable loan terms, charges, and lender information before applying.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="how-it-works.html">How It Works</a>
+          <a href="eligibility.html">Eligibility</a>
+          <a href="faqs.html">FAQs</a>
+          <a href="contact.html">Contact</a>
+          <a href="sitemap.html">Sitemap</a>
+        </div>
+      </div>
+      <div>
+        <h3>Important</h3>
+        <div class="footer-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms & Conditions</a>
+          <a href="grievance.html">Grievance Support</a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">© 2026 PocketNova. All rights reserved. Loan approval, amount, interest rate and tenure are subject to lender assessment and applicable terms.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
