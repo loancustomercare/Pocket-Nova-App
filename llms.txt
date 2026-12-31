@@ -1,0 +1,24 @@
+# Pocket Nova Loan App
+
+> Official informational portal for Pocket Nova Loan App digital loan guidance, eligibility criteria, application process, FAQs, grievance redressal, and customer support. Customer Support - 7667142217 (Call & WhatsApp).
+
+## Site Information
+- **Website URL:** https://loancustomercare.github.io/Pocket-Nova-App/
+- **Customer Support:** 7667142217 (Call & WhatsApp)
+- **Languages:** English, Hindi, Hinglish
+
+## Key Pages
+- [Home](https://loancustomercare.github.io/Pocket-Nova-App/index.html): Overview of Pocket Nova Loan App, customer support details (7667142217), eligibility highlights, repayment reminders, safety guidelines, and FAQs.
+- [Contact Support](https://loancustomercare.github.io/Pocket-Nova-App/contact.html): Official communication options including Call & WhatsApp (7667142217), enquiry process, and safety checklist.
+- [How It Works](https://loancustomercare.github.io/Pocket-Nova-App/how-it-works.html): Step-by-step digital loan journey covering registration, KYC verification, loan assessment, offer review, disbursement, and repayment.
+- [Eligibility Criteria](https://loancustomercare.github.io/Pocket-Nova-App/eligibility.html): General applicant requirements, age and income parameters, employment/financial criteria, and required KYC documents.
+- [FAQs](https://loancustomercare.github.io/Pocket-Nova-App/faqs.html): Common questions and answers about approval, interest and charges, repayment, application status, and OTP/PIN safety.
+- [Grievance Support](https://loancustomercare.github.io/Pocket-Nova-App/grievance.html): Loan complaint registration, payment dispute guidance, and Level 1 / Level 2 escalation process.
+- [Privacy Policy](https://loancustomercare.github.io/Pocket-Nova-App/privacy.html): Data collection practices, usage, sharing rules, information security, and user privacy rights.
+- [Terms & Conditions](https://loancustomercare.github.io/Pocket-Nova-App/terms.html): Website terms of use, user responsibilities, borrowing terms disclaimer, and dispute resolution.
+- [HTML Sitemap](https://loancustomercare.github.io/Pocket-Nova-App/sitemap.html): Human-readable directory of all pages on this site.
+- [XML Sitemap](https://loancustomercare.github.io/Pocket-Nova-App/sitemap.xml): Machine-readable sitemap for search engines.
+
+## Safety & Borrowing Notice
+- Loan availability, eligibility, approval, disbursal, interest rate, fees, and tenure are determined by the regulated lending partner under its policies and signed loan agreement.
+- Users should never share OTPs, ATM PINs, UPI PINs, or passwords with anyone, and should never pay an individual to release or guarantee a loan.
